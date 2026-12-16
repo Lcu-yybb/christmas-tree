@@ -1,4 +1,4 @@
-# Grand Luxury Tree — Atelier Edition（二创优化版）
+# Grand Luxury Tree — Atelier Edition
 
 一个单文件可离线运行的 3D 交互式高定圣诞树 WebGL 应用，支持手势识别、照片云与 Base64 打包导出、星愿祈福、多套高定主题配色、高清纪念明信片生成以及离线水晶八音盒 BGM。
 
